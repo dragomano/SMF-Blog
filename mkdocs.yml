@@ -134,6 +134,7 @@ hooks:
   - hooks/navigation.py
   - hooks/related.py
   - hooks/sort_tags.py
+  - hooks/fix_rss_images.py
 
 plugins:
   # - offline:
@@ -156,7 +157,9 @@ plugins:
       auto_caption: true
       caption_position: top
       auto_themed: true
-  - social
+  - social:
+      cards_layout_options:
+        logo: docs/assets/transparent.png # Прозрачная заглушка: без логотипа на карточках, theme.logo не трогаем
   # - pub-social: # pip install mkdocs-publisher
   #     site_name_in_title:
   #       location: after
