@@ -4,7 +4,7 @@ long_title: Top First Post - закрепляем первое сообщени�
 description: Как закрепить первое сообщение темы на каждой её странице?
 date: 2010-02-19
 authors: [digger]
-tags: [SMF 2.0, сообщения, темы]
+tags: [SMF 2.0, SMF 2.1, сообщения, темы]
 categories: [reviews]
 ---
 
