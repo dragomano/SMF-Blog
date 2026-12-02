@@ -35,11 +35,10 @@ categories: [translations]
 {{ img('Просмотр всех созданных опросов с ранжированием', 'ranked_polls_view.png') }}
 
 {{ download('https://boredskull.net/forum/index.php?action=boarddownloads;sa=topic;id=32') }}
-{{ github('https://github.com/boredskull/Ranked-Polls') }}
 
 ??? Русификация
 
-    Добавить файл `Themes\default\languages\RankedPolls.russian.php`:
+    Создайте файл `Themes\default\languages\RankedPolls.russian.php` в кодировке UTF-8 без BOM:
 
     ```php
     <?php
